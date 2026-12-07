@@ -17,7 +17,7 @@ rank == m.
 
 Example: one row of a per equation, one column per unknown (0 for a missing unknown).
      x +  y +  z =  6
-          2y + 5z = -4
+         2y + 5z = -4
     2x + 5y -  z = 27
     Result<double[]> r = solveLinear(
             new double[][] {{1, 1, 1}, {0, 2, 5}, {2, 5, -1}}, new double[] {6, -4, 27});

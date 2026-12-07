@@ -17,7 +17,7 @@ iff rank == m.
 
 Example: one row of a per equation, one column per unknown (0 for a missing unknown).
      x +  y +  z =  6
-          2y + 5z = -4
+         2y + 5z = -4
     2x + 5y -  z = 27
     auto [rank, x] = solve_linear({{1, 1, 1}, {0, 2, 5}, {2, 5, -1}}, {6, -4, 27});
     // rank == 3, so the solution is unique: *x == {5.0, 3.0, -2.0}, i.e. x=5, y=3, z=-2
