@@ -25,6 +25,7 @@ They're intended to be printed and manually typed as needed during the contest.
 | Dijkstra | [Python](./python/dijkstra.py) | [C++](./cpp/dijkstra.cpp) | [Java](./java/dijkstra.java) |
 | Edmonds-Karp | [Python](./python/edmonds_karp.py) | [C++](./cpp/edmonds_karp.cpp) | [Java](./java/edmonds_karp.java) |
 | Fenwick Tree | [Python](./python/fenwick_tree.py) | [C++](./cpp/fenwick_tree.cpp) | [Java](./java/fenwick_tree.java) |
+| Gaussian Elimination | [Python](./python/gaussian_elimination.py) | [C++](./cpp/gaussian_elimination.cpp) | [Java](./java/gaussian_elimination.java) |
 | KMP | [Python](./python/kmp.py) | [C++](./cpp/kmp.cpp) | [Java](./java/kmp.java) |
 | Kosaraju SCC | [Python](./python/kosaraju_scc.py) | [C++](./cpp/kosaraju_scc.cpp) | [Java](./java/kosaraju_scc.java) |
 | LCA | [Python](./python/lca.py) | [C++](./cpp/lca.cpp) | [Java](./java/lca.java) |

@@ -44,6 +44,10 @@ FROM toolchain AS fenwick_tree
 COPY fenwick_tree.cpp ./
 RUN /lint.sh fenwick_tree
 
+FROM toolchain AS gaussian_elimination
+COPY gaussian_elimination.cpp ./
+RUN /lint.sh gaussian_elimination
+
 FROM toolchain AS kmp
 COPY kmp.cpp ./
 RUN /lint.sh kmp
@@ -104,6 +108,7 @@ RUN --mount=from=bellman_ford,src=/out/bellman_ford.success,target=/mnt/bellman_
     --mount=from=dijkstra,src=/out/dijkstra.success,target=/mnt/dijkstra.success \
     --mount=from=edmonds_karp,src=/out/edmonds_karp.success,target=/mnt/edmonds_karp.success \
     --mount=from=fenwick_tree,src=/out/fenwick_tree.success,target=/mnt/fenwick_tree.success \
+    --mount=from=gaussian_elimination,src=/out/gaussian_elimination.success,target=/mnt/gaussian_elimination.success \
     --mount=from=kmp,src=/out/kmp.success,target=/mnt/kmp.success \
     --mount=from=kosaraju_scc,src=/out/kosaraju_scc.success,target=/mnt/kosaraju_scc.success \
     --mount=from=lca,src=/out/lca.success,target=/mnt/lca.success \
